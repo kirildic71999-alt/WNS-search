@@ -7,9 +7,77 @@ from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
 
 START_URLS = [
+
+    # Энциклопедии
+    "https://en.wikipedia.org/",
+    "https://ru.wikipedia.org/",
+    "https://www.wikidata.org/",
+    "https://www.wiktionary.org/",
+    "https://www.wikisource.org/",
+
+    # Технологии
+    "https://www.microsoft.com/",
+    "https://www.apple.com/",
+    "https://www.google.com/",
+    "https://www.mozilla.org/",
+    "https://www.ibm.com/",
+    "https://www.intel.com/",
+    "https://www.amd.com/",
+    "https://www.nvidia.com/",
+    "https://www.samsung.com/",
+
+    # Программирование
+    "https://github.com/",
+    "https://stackoverflow.com/",
     "https://www.python.org/",
     "https://docs.python.org/3/",
-    "https://www.wikipedia.org/"
+    "https://developer.mozilla.org/",
+    "https://www.w3.org/",
+    "https://www.gnu.org/",
+    "https://www.kernel.org/",
+
+    # Игры
+    "https://store.steampowered.com/",
+    "https://www.minecraft.net/",
+    "https://www.roblox.com/",
+    "https://www.epicgames.com/",
+    "https://www.gog.com/",
+    "https://www.ign.com/",
+
+    # Наука
+    "https://www.nasa.gov/",
+    "https://www.esa.int/",
+    "https://home.cern/",
+    "https://www.nature.com/",
+    "https://www.sciencedaily.com/",
+
+    # Новости
+    "https://www.bbc.com/",
+    "https://www.reuters.com/",
+    "https://apnews.com/",
+    "https://www.theguardian.com/",
+
+    # Интернет и архивы
+    "https://archive.org/",
+    "https://www.gutenberg.org/",
+    "https://www.openlibrary.org/",
+    "https://www.britannica.com/",
+
+    # Искусство и культура
+    "https://www.deviantart.com/",
+    "https://www.artstation.com/",
+    "https://www.behance.net/",
+    "https://www.metmuseum.org/",
+
+    # Музыка
+    "https://www.last.fm/",
+    "https://musicbrainz.org/",
+    "https://soundcloud.com/",
+
+    # Образование
+    "https://www.khanacademy.org/",
+    "https://www.open.edu/"
+
 ]
 
 MAX_PAGES = 40
