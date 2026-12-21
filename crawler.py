@@ -80,7 +80,7 @@ START_URLS = [
 
 ]
 
-MAX_PAGES = 40
+MAX_PAGES = 500
 USER_AGENT = "WNSSearchBot/0.1"
 
 class PageParser(HTMLParser):
@@ -193,7 +193,7 @@ while queue and len(results) < MAX_PAGES:
                 parsed.scheme == "https"
                 and parsed.netloc == urlparse(url).netloc
                 and new_url not in visited
-                and len(queue) < 200
+                and len(queue) < 2000
             ):
                 queue.append(new_url)
 
