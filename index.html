@@ -2,44 +2,65 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WNS Search</title>
 
 <style>
 body {
     font-family: Tahoma, sans-serif;
-    text-align: center;
-    background: linear-gradient(
-        #85c9ff,
-        #ffffff
-    );
+    margin: 0;
+    background: linear-gradient(#8acaff, #fff);
     min-height: 100vh;
 }
 
 header {
-    background: linear-gradient(
-        #0066cc,
-        #66bbff
-    );
+    padding: 25px;
     color: white;
+    background: linear-gradient(#0055aa, #55baff);
+    border-bottom: 3px solid #004488;
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
     padding: 20px;
-    border-radius: 10px;
 }
 
 input {
-    width: 320px;
-    max-width: 80%;
-    padding: 10px;
+    width: 65%;
+    padding: 12px;
     border: 1px solid #6699cc;
+    border-radius: 5px;
 }
 
 button {
-    padding: 10px 20px;
-    background: linear-gradient(
-        white,
-        #99ccff
-    );
-    border: 1px solid #336699;
+    padding: 12px 20px;
+    background: linear-gradient(white, #9bd0ff);
+    border: 1px solid #4477aa;
+    border-radius: 5px;
     cursor: pointer;
+}
+
+.result {
+    background: white;
+    padding: 15px;
+    margin-top: 12px;
+    border: 1px solid #aaccff;
+    border-radius: 8px;
+}
+
+.result a {
+    color: #0044aa;
+    font-size: 18px;
+}
+
+.result p {
+    color: #555;
+}
+
+.url {
+    color: green;
+    overflow-wrap: anywhere;
 }
 </style>
 </head>
@@ -48,24 +69,103 @@ button {
 
 <header>
 <h1>WNS Search</h1>
-<p>Search the Web with Winos</p>
+<p>Win Network Services</p>
 </header>
 
-<br><br>
+<main>
 
-<form action="https://www.bing.com/search"
-      method="GET">
+<h2>Поиск в интернете</h2>
 
-<input type="text"
-       name="q"
-       placeholder="Поиск в интернете..."
-       required>
-
-<button type="submit">
-Поиск
-</button>
-
+<form id="searchForm">
+<input id="query" placeholder="Что вы ищете?" required>
+<button>Поиск</button>
 </form>
+
+<div id="results" aria-live="polite"></div>
+
+</main>
+
+<script>
+let database = [];
+
+async function loadDatabase() {
+    try {
+        const response = await fetch("index.json");
+
+        if (!response.ok) {
+            throw new Error("Database unavailable");
+        }
+
+        database = await response.json();
+    } catch {
+        document.getElementById("results").textContent =
+            "Поисковый индекс пока недоступен.";
+    }
+}
+
+function search() {
+    const query = document.getElementById("query")
+        .value.toLowerCase().trim();
+
+    const container = document.getElementById("results");
+    container.replaceChildren();
+
+    if (!query) return;
+
+    const words = query.split(/\s+/);
+
+    const matches = database
+        .map(page => {
+            const title = (page.title || "").toLowerCase();
+            const text = (page.text || "").toLowerCase();
+
+            const score = words.reduce((total, word) => {
+                return total +
+                    (title.includes(word) ? 5 : 0) +
+                    (text.includes(word) ? 1 : 0);
+            }, 0);
+
+            return {page, score};
+        })
+        .filter(item => item.score > 0)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 30);
+
+    const heading = document.createElement("p");
+    heading.textContent = `Найдено: ${matches.length}`;
+    container.append(heading);
+
+    for (const {page} of matches) {
+        const box = document.createElement("div");
+        box.className = "result";
+
+        const link = document.createElement("a");
+        link.href = page.url;
+        link.textContent = page.title || page.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        const url = document.createElement("div");
+        url.className = "url";
+        url.textContent = page.url;
+
+        const description = document.createElement("p");
+        description.textContent =
+            (page.text || "").slice(0, 250) + "...";
+
+        box.append(link, url, description);
+        container.append(box);
+    }
+}
+
+document.getElementById("searchForm")
+    .addEventListener("submit", event => {
+        event.preventDefault();
+        search();
+    });
+
+loadDatabase();
+</script>
 
 </body>
 </html>
