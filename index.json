@@ -2,251 +2,351 @@
   {
     "url": "https://en.wikipedia.org/",
     "title": "Wikipedia (English)",
-    "text": "Free online encyclopedia, articles and knowledge in English. Категория: Энциклопедии."
+    "text": "Англоязычная энциклопедия"
   },
   {
     "url": "https://ru.wikipedia.org/",
     "title": "Википедия",
-    "text": "Свободная энциклопедия на русском языке. Категория: Энциклопедии."
+    "text": "Русскоязычная энциклопедия"
   },
   {
     "url": "https://www.wikidata.org/",
     "title": "Wikidata",
-    "text": "Открытая база структурированных знаний. Категория: Энциклопедии."
+    "text": "Открытая база знаний"
   },
   {
     "url": "https://www.wiktionary.org/",
     "title": "Wiktionary",
-    "text": "Свободный словарь слов и языков. Категория: Энциклопедии."
+    "text": "Словарь"
   },
   {
     "url": "https://www.wikisource.org/",
     "title": "Wikisource",
-    "text": "Библиотека свободных текстов. Категория: Энциклопедии."
+    "text": "Библиотека текстов"
   },
   {
     "url": "https://www.microsoft.com/",
     "title": "Microsoft",
-    "text": "Windows, Microsoft 365, программное обеспечение и технологии. Категория: Технологии."
+    "text": "Windows и технологии Microsoft"
   },
   {
     "url": "https://www.apple.com/",
     "title": "Apple",
-    "text": "Mac, iPhone, iPad, технологии и устройства. Категория: Технологии."
+    "text": "Технологии и устройства"
   },
   {
     "url": "https://www.google.com/",
     "title": "Google",
-    "text": "Поиск в интернете и интернет-сервисы. Категория: Технологии."
+    "text": "Поисковая система и сервисы"
   },
   {
     "url": "https://www.mozilla.org/",
     "title": "Mozilla",
-    "text": "Firefox, интернет и открытые технологии. Категория: Технологии."
+    "text": "Firefox и открытый веб"
   },
   {
     "url": "https://www.ibm.com/",
     "title": "IBM",
-    "text": "Корпоративные технологии и программное обеспечение. Категория: Технологии."
+    "text": "Компьютерные технологии"
   },
   {
     "url": "https://www.intel.com/",
     "title": "Intel",
-    "text": "Процессоры и вычислительные технологии. Категория: Технологии."
+    "text": "Процессоры"
   },
   {
     "url": "https://www.amd.com/",
     "title": "AMD",
-    "text": "Процессоры и видеокарты. Категория: Технологии."
+    "text": "Процессоры и видеокарты"
   },
   {
     "url": "https://www.nvidia.com/",
     "title": "NVIDIA",
-    "text": "Графические процессоры и искусственный интеллект. Категория: Технологии."
+    "text": "Графические процессоры"
   },
   {
     "url": "https://www.samsung.com/",
     "title": "Samsung",
-    "text": "Электроника, телефоны и устройства. Категория: Технологии."
+    "text": "Электроника"
   },
   {
     "url": "https://github.com/",
     "title": "GitHub",
-    "text": "Репозитории Git, исходный код и разработка программ. Категория: Программирование."
+    "text": "Платформа для исходного кода"
   },
   {
     "url": "https://stackoverflow.com/",
     "title": "Stack Overflow",
-    "text": "Вопросы и ответы по программированию. Категория: Программирование."
+    "text": "Вопросы по программированию"
   },
   {
     "url": "https://www.python.org/",
     "title": "Python",
-    "text": "Язык программирования Python. Категория: Программирование."
+    "text": "Язык программирования"
   },
   {
     "url": "https://docs.python.org/3/",
     "title": "Python Documentation",
-    "text": "Документация языка Python 3. Категория: Программирование."
+    "text": "Документация Python"
   },
   {
     "url": "https://developer.mozilla.org/",
     "title": "MDN Web Docs",
-    "text": "HTML, CSS, JavaScript и веб-разработка. Категория: Программирование."
+    "text": "Документация веб-технологий"
   },
   {
     "url": "https://www.w3.org/",
     "title": "W3C",
-    "text": "Веб-стандарты и технологии Всемирной паутины. Категория: Программирование."
+    "text": "Веб-стандарты"
   },
   {
     "url": "https://www.gnu.org/",
     "title": "GNU",
-    "text": "Свободное программное обеспечение. Категория: Программирование."
+    "text": "Свободное программное обеспечение"
   },
   {
     "url": "https://www.kernel.org/",
     "title": "Linux Kernel",
-    "text": "Исходный код и выпуски ядра Linux. Категория: Программирование."
+    "text": "Ядро Linux"
   },
   {
     "url": "https://store.steampowered.com/",
     "title": "Steam",
-    "text": "Магазин компьютерных игр. Категория: Игры."
+    "text": "Магазин игр"
   },
   {
     "url": "https://www.minecraft.net/",
     "title": "Minecraft",
-    "text": "Игра Minecraft. Категория: Игры."
+    "text": "Игра Minecraft"
   },
   {
     "url": "https://www.roblox.com/",
     "title": "Roblox",
-    "text": "Игровая платформа Roblox. Категория: Игры."
+    "text": "Игровая платформа"
   },
   {
     "url": "https://www.epicgames.com/",
     "title": "Epic Games",
-    "text": "Компьютерные игры и магазин. Категория: Игры."
+    "text": "Игры и магазин"
   },
   {
     "url": "https://www.gog.com/",
     "title": "GOG",
-    "text": "Магазин компьютерных игр. Категория: Игры."
+    "text": "Магазин игр"
   },
   {
     "url": "https://www.ign.com/",
     "title": "IGN",
-    "text": "Игровые новости и обзоры. Категория: Игры."
+    "text": "Игровые обзоры"
   },
   {
     "url": "https://www.nasa.gov/",
     "title": "NASA",
-    "text": "Космические исследования и авиация. Категория: Наука."
+    "text": "Космос и наука"
   },
   {
     "url": "https://www.esa.int/",
     "title": "ESA",
-    "text": "Европейское космическое агентство. Категория: Наука."
+    "text": "Космические исследования"
   },
   {
     "url": "https://home.cern/",
     "title": "CERN",
-    "text": "Физика частиц и научные исследования. Категория: Наука."
+    "text": "Физика частиц"
   },
   {
     "url": "https://www.nature.com/",
     "title": "Nature",
-    "text": "Научные публикации и исследования. Категория: Наука."
+    "text": "Научные публикации"
   },
   {
     "url": "https://www.sciencedaily.com/",
     "title": "ScienceDaily",
-    "text": "Новости науки и исследований. Категория: Наука."
+    "text": "Научные новости"
   },
   {
     "url": "https://www.bbc.com/",
     "title": "BBC",
-    "text": "Международные новости. Категория: Новости."
+    "text": "Новости"
   },
   {
     "url": "https://www.reuters.com/",
     "title": "Reuters",
-    "text": "Мировые новости и агентство информации. Категория: Новости."
+    "text": "Международные новости"
   },
   {
     "url": "https://apnews.com/",
     "title": "Associated Press",
-    "text": "Новости международного агентства AP. Категория: Новости."
+    "text": "Новости"
   },
   {
     "url": "https://www.theguardian.com/",
     "title": "The Guardian",
-    "text": "Новости, аналитика и культура. Категория: Новости."
+    "text": "Новости"
   },
   {
     "url": "https://archive.org/",
     "title": "Internet Archive",
-    "text": "Архив сайтов, медиа и материалов. Категория: Архивы и книги."
+    "text": "Цифровой архив"
   },
   {
     "url": "https://www.gutenberg.org/",
     "title": "Project Gutenberg",
-    "text": "Бесплатные электронные книги. Категория: Архивы и книги."
+    "text": "Электронные книги"
   },
   {
     "url": "https://www.openlibrary.org/",
     "title": "Open Library",
-    "text": "Каталог и библиотека книг. Категория: Архивы и книги."
+    "text": "Книги"
   },
   {
     "url": "https://www.britannica.com/",
     "title": "Britannica",
-    "text": "Энциклопедия и справочные статьи. Категория: Архивы и книги."
+    "text": "Энциклопедия"
   },
   {
     "url": "https://www.deviantart.com/",
     "title": "DeviantArt",
-    "text": "Сообщество художников и цифровое искусство. Категория: Искусство."
+    "text": "Цифровое искусство"
   },
   {
     "url": "https://www.artstation.com/",
     "title": "ArtStation",
-    "text": "Портфолио художников и концепт-арт. Категория: Искусство."
+    "text": "Концепт-арт"
   },
   {
     "url": "https://www.behance.net/",
     "title": "Behance",
-    "text": "Дизайн и творческие проекты. Категория: Искусство."
+    "text": "Дизайн"
   },
   {
     "url": "https://www.metmuseum.org/",
-    "title": "The Metropolitan Museum of Art",
-    "text": "Музей, искусство и коллекции. Категория: Искусство."
+    "title": "Metropolitan Museum of Art",
+    "text": "Искусство"
   },
   {
     "url": "https://www.last.fm/",
     "title": "Last.fm",
-    "text": "Музыка, исполнители и прослушивания. Категория: Музыка."
+    "text": "Музыка"
   },
   {
     "url": "https://musicbrainz.org/",
     "title": "MusicBrainz",
-    "text": "Открытая музыкальная база данных. Категория: Музыка."
+    "text": "Каталог музыкальных записей"
   },
   {
     "url": "https://soundcloud.com/",
     "title": "SoundCloud",
-    "text": "Аудио, исполнители и музыка. Категория: Музыка."
+    "text": "Музыка и аудио"
   },
   {
     "url": "https://www.khanacademy.org/",
     "title": "Khan Academy",
-    "text": "Бесплатные образовательные материалы. Категория: Образование."
+    "text": "Образование"
   },
   {
     "url": "https://www.open.edu/",
-    "title": "The Open University",
-    "text": "Высшее образование и дистанционное обучение. Категория: Образование."
+    "title": "Open University",
+    "text": "Образование"
+  },
+  {
+    "url": "https://sites.google.com/view/wincorpprogandos/",
+    "title": "WNS / WinCorp",
+    "text": "Сайт проекта WNS и WinCorp"
+  },
+  {
+    "url": "https://www.yandex.com/",
+    "title": "Yandex",
+    "text": "Поисковая система"
+  },
+  {
+    "url": "https://www.bing.com/",
+    "title": "Bing",
+    "text": "Поисковая система Microsoft"
+  },
+  {
+    "url": "https://search.yahoo.com/",
+    "title": "Yahoo Search",
+    "text": "Поиск в интернете"
+  },
+  {
+    "url": "https://duckduckgo.com/",
+    "title": "DuckDuckGo",
+    "text": "Поисковая система"
+  },
+  {
+    "url": "https://www.youtube.com/",
+    "title": "YouTube",
+    "text": "Видеохостинг и видео"
+  },
+  {
+    "url": "https://www.twitch.tv/",
+    "title": "Twitch",
+    "text": "Прямые трансляции"
+  },
+  {
+    "url": "https://vimeo.com/",
+    "title": "Vimeo",
+    "text": "Видеохостинг"
+  },
+  {
+    "url": "https://www.dailymotion.com/",
+    "title": "Dailymotion",
+    "text": "Видеохостинг"
+  },
+  {
+    "url": "https://www.wikipedia.org/",
+    "title": "Wikipedia",
+    "text": "Многоязычная энциклопедия"
+  },
+  {
+    "url": "https://www.reddit.com/",
+    "title": "Reddit",
+    "text": "Сообщества и обсуждения"
+  },
+  {
+    "url": "https://www.quora.com/",
+    "title": "Quora",
+    "text": "Вопросы и ответы"
+  },
+  {
+    "url": "https://www.wikimedia.org/",
+    "title": "Wikimedia",
+    "text": "Проекты свободных знаний"
+  },
+  {
+    "url": "https://www.amazon.com/",
+    "title": "Amazon",
+    "text": "Интернет-магазин"
+  },
+  {
+    "url": "https://www.netflix.com/",
+    "title": "Netflix",
+    "text": "Фильмы и сериалы"
+  },
+  {
+    "url": "https://www.linkedin.com/",
+    "title": "LinkedIn",
+    "text": "Профессиональная социальная сеть"
+  },
+  {
+    "url": "https://www.instagram.com/",
+    "title": "Instagram",
+    "text": "Фото и видео"
+  },
+  {
+    "url": "https://www.facebook.com/",
+    "title": "Facebook",
+    "text": "Социальная сеть"
+  },
+  {
+    "url": "https://www.openstreetmap.org/",
+    "title": "OpenStreetMap",
+    "text": "Открытая карта"
+  },
+  {
+    "url": "https://www.imdb.com/",
+    "title": "IMDb",
+    "text": "База фильмов и сериалов"
   }
 ]
